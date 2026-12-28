@@ -1,0 +1,1 @@
+Flattens YAML anchors in Docker layer specs and renders a minimal ASCII bar chart of layer sizes, with -q to omit summary headers.
